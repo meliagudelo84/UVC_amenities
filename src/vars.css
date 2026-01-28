@@ -1,0 +1,69 @@
+/* Figma Styles of your File */:root {
+  /* Colors */
+  --email-gradient: linear-gradient(180deg, rgba(255, 255, 255, 1.00) 0%,rgba(140, 163, 217, 1.00) 100%);
+  --primary-button-accent-primary-button-accent-50: #fdfcfe;
+  --primary-button-accent-primary-button-accent-100: #f6f1fb;
+  --primary-button-accent-primary-button-accent-200: #ece0f6;
+  --primary-button-accent-primary-button-accent-300: #ddc8ee;
+  --primary-button-accent-primary-button-accent-400: #c9aae5;
+  --primary-button-accent-primary-button-accent-500: #b284d9;
+  --primary-button-accent-primary-button-accent-600: #9658cc;
+  --primary-button-accent-primary-button-accent-700: #7435ac;
+  --primary-button-accent-primary-button-accent-800: #421e62;
+  --primary-button-accent-primary-button-accent-900: #241136;
+  --primary-button-accent-primary-button-accent-950: #1a0c27;
+  --gold-gold-50: #fffdfc;
+  --gold-gold-100: #fdf9f2;
+  --gold-gold-200: #fbf1e1;
+  --gold-gold-300: #f8e6c9;
+  --gold-gold-400: #f4d8ab;
+  --gold-gold-500: #eec686;
+  --gold-gold-600: #e9b25a;
+  --gold-gold-700: #e29a28;
+  --gold-gold-800: #815612;
+  --gold-gold-900: #422c09;
+  --gold-gold-950: #2d1e06;
+  --gray-gray-50: #fbfcfc;
+  --gray-gray-100: #f0f3f4;
+  --gray-gray-200: #dde3e7;
+  --gray-gray-300: #c3cdd5;
+  --gray-gray-400: #a2b2bd;
+  --gray-gray-500: #7990a0;
+  --gray-gray-600: #526674;
+  --gray-gray-700: #2a343c;
+  --gray-gray-800: #1f262b;
+  --gray-gray-900: #181d21;
+  --gray-gray-950: #151a1e;
+  --light-grey-light-grey-50: #ffffff;
+  --light-grey-light-grey-100: #fefefe;
+  --light-grey-light-grey-200: #fdfdfd;
+  --light-grey-light-grey-300: #fcfcfc;
+  --light-grey-light-grey-400: #fafafa;
+  --light-grey-light-grey-500: #f8f8f8;
+  --light-grey-light-grey-600: #f5f5f5;
+  --light-grey-light-grey-700: #f2f2f2;
+  --light-grey-light-grey-800: #7a7a7a;
+  --light-grey-light-grey-900: #323232;
+  --light-grey-light-grey-950: #1a1a1a;
+
+  /* Fonts */
+  /* Effects */
+
+}
+/* Figma Color Variables of your File */[data-variable-collection-mode=mode-1] {
+  /* mode-1 */
+  --cta: #3579ea;
+  --blue-900: #182b56;
+  --blue-950: #06163a;
+  --blue-300: #8ca3d9;
+  --blue-400: #6e8acc;
+  --blue-100: #e2ebff;
+  --blue-600: #355aad;
+  --teal-500: #00c0d5;
+  --yellow-500: #fabc41;
+  --teal-600: #009daf;
+  --yellow-200: #ffd174;
+  --peach-500: #fd643a;
+  --white: #ffffff;
+}
+
